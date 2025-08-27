@@ -1,0 +1,22 @@
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    background-color: rgb(207, 240, 240);
+    gap: 45px;
+}
+
+nav a {
+    text-decoration: none;
+    color: aliceblue;
+    transition:all 0.7s;
+}
+
+nav a:hover {
+    color: rgba(18, 3, 53, 0.575);
+}
+
+nav a svg {
+    margin-right: 4px;
+}
